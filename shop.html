@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المتجر</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+<body class="homel">
+
+<header>
+<h1>🍒 متجر كرز</h1>
+<a href="index.html">الرئيسية</a>
+</header>
+
+<section class="products">
+
+<div class="card">
+<img src="images/p1.jpg">
+<h3>عطر الليل</h3>
+<p>150 ريال</p>
+<button onclick="like(this)"style="font-size: 30px;color:black;">♡</button>
+<a href="login.html" class="buy">شراء</a>
+</div>
+
+<div class="card">
+<img src="images/p2.jpg">
+<h3>عطر الملك</h3>
+<p>180 ريال</p>
+<button onclick="like(this)"style="font-size: 30px;color:black;">♡</button>
+<a href="login.html" class="buy">شراء</a>
+</div>
+
+<div class="card">
+<img src="images/p3.jpg">
+<h3>عطر العود</h3>
+<p>220 ريال</p>
+<button onclick="like(this)"style="font-size: 30px;color:black;">♡</button>
+<a href="login.html" class="buy">شراء</a>
+</div>
+
+<div class="card">
+<img src="images/p4.jpg">
+<h3>عطر البحر</h3>
+<p>170 ريال</p>
+<button onclick="like(this)"style="font-size: 30px;color:black;">♡</button>
+<a href="login.html" class="buy">شراء</a>
+</div>
+
+<div class="card">
+<img src="images/p5.jpg">
+<h3>عطر النخبة</h3>
+<p>250 ريال</p>
+<button onclick="like(this)"style="font-size: 30px;color:black;">♡</button>
+<a href="login.html" class="buy">شراء</a>
+</div>
+
+<div class="card">
+<img src="images/p6.jpg">
+<h3>عطر الفخامة</h3>
+<p>300 ريال</p>
+<button onclick="like(this)" style="font-size: 30px;color:black;">♡</button>
+<script>
+function like(btn) {
+  if (btn.style.color === "red") {
+    btn.style.color = "black";
+  } else {
+    btn.style.color = "red";
+  }
+}
+</script>
+<a href="login.html" class="buy">شراء</a>
+</div>
+
+</section>
